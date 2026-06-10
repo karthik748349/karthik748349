@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi there 👋, I'm Karthik G Bhat
 
-<!--
-**karthik748349/karthik748349** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Full Stack Java Developer passionate about building web applications and solving real-world problems.
 
-Here are some ideas to get you started:
+🔭 Currently working on Full Stack projects using Spring Boot, React, Node.js, and MySQL.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Continuously learning new technologies and improving my problem-solving skills.
+
+## 🛠️ Technologies & Tools
+
+* Java
+* Spring Boot
+* React
+* Node.js
+* JavaScript
+* MySQL
+* Git & GitHub
+* C Programming
+* Web Technologies
+* Operating Systems
+* Computer Networks
+* Data Structures & Algorithms
+
+## 📫 Connect With Me
+
+* LinkedIn: https://www.linkedin.com/in/karthik-bhat-a52b76317/
+* Email: [bhatkarthik93@gmail.com](mailto:bhatkarthik93@gmail.com)
